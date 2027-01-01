@@ -10,6 +10,10 @@ Originally developed as a frontend project for the **Web Technology Design (WTD)
 
 Deployed on Render using Docker, with TiDB Cloud as the database.
 
+## 🎥 Project Demonstration
+
+🔗 [Watch EduQuest Demo](https://drive.google.com/file/d/1yxW0AdYF1f18V0WoEh6MnRlUPWQUeiGg/view?usp=sharing)
+
 ## 📌 Project Information
 
 - **Project Title:** EduQuest — A Gamified Learning Platform for Exploring India
