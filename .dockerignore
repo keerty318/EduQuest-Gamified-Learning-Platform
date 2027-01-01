@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+.env.*
+.vscode
+*.pem
+*.doc
+*.docx
+*.log
+backend/database/
+*.md
