@@ -4,6 +4,12 @@ EduQuest is an interactive educational gaming platform that helps students explo
 
 Originally developed as a frontend project for the **Web Technology Design (WTD) coursework at Velammal College of Engineering and Technology**, EduQuest has been extended with a PHP backend and a MySQL/MariaDB database to support user authentication, persistent game scores, progress tracking and a leaderboard.
 
+## Live Demo
+
+🔗 https://eduquest-gamified-learning-platform.onrender.com
+
+Deployed on Render using Docker, with TiDB Cloud as the database.
+
 ## 📌 Project Information
 
 - **Project Title:** EduQuest — A Gamified Learning Platform for Exploring India
